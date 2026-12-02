@@ -17,6 +17,7 @@ Open the wheel at your pointer with a keyboard shortcut or a side mouse button. 
 - Choose click-only launch by turning off Launch by movement.
 - Drag shortcuts directly to reorder them; lock shortcuts to prevent accidental moves.
 - With Pro, drop a shortcut onto another in the main wheel to create a subwheel.
+- Reorder shortcuts in a subwheel with a smooth insertion preview, or drag them inward to the main wheel.
 - Use the interface in English, Russian or Romanian.
 
 | Free | Pro |
@@ -32,9 +33,9 @@ Pro keeps working offline after activation. Starting with 1.1.10, paste the shor
 
 ## Install
 
-Download the [CosmoFlick 1.1.12 Dev installer](https://github.com/ivanmasiutin-ai/CosmoFlick-Releases/releases/tag/key-v1.1.12) for Windows 10 and 11.
+Download the [CosmoFlick 1.1.13 Dev installer](https://github.com/ivanmasiutin-ai/CosmoFlick-Releases/releases/tag/key-v1.1.13) for Windows 10 and 11.
 
-**The app and installer do not have Windows Authenticode signatures. Windows may show an unknown publisher or a SmartScreen warning. Install 1.1.12 manually once to enable updates verified by CosmoFlick's own pinned key.** Read the release notes and limitations before testing.
+**The app and installer do not have Windows Authenticode signatures. Windows may show an unknown publisher or a SmartScreen warning. Clients older than 1.1.12 must install a compatible version manually once to enable updates verified by CosmoFlick's own pinned key.** Read the release notes and limitations before testing.
 
 The installer installs for your Windows account without administrator access. Close CosmoFlick from the tray before installing. Uninstalling keeps your settings, wheels and Pro activation.
 
