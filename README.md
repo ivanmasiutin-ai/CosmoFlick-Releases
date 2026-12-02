@@ -33,7 +33,7 @@ Pro keeps working offline after activation. Starting with 1.1.10, paste the shor
 
 ## Install
 
-Download the [CosmoFlick 1.1.14 Dev installer](https://github.com/ivanmasiutin-ai/CosmoFlick-Releases/releases/tag/key-v1.1.14) for Windows 10 and 11.
+Download the [CosmoFlick 1.1.15 Stable installer](https://github.com/ivanmasiutin-ai/CosmoFlick-Releases/releases/tag/key-v1.1.15) for Windows 10 and 11. This release is available through both Stable and Dev update channels.
 
 **The app and installer do not have Windows Authenticode signatures. Windows may show an unknown publisher or a SmartScreen warning. Clients older than 1.1.12 must install a compatible version manually once to enable updates verified by CosmoFlick's own pinned key.** Read the release notes and limitations before testing.
 
@@ -45,7 +45,7 @@ After starting, open CosmoFlick from the tray to configure its shortcut and mous
 
 ## Dev and Stable
 
-**Stable** is the default update channel for tested releases. **Dev** includes GitHub pre-releases for testing upcoming versions. No Stable installer is published yet. Choose a channel in **Settings → System**. Clients older than 1.1.12 do not discover the new `key-v` releases; use the release page above for the one-time manual update. The older `manual-v` releases remain available.
+**Stable** is the default update channel for tested releases. **Dev** includes Stable releases and GitHub pre-releases for testing upcoming versions. Both channels currently offer 1.1.15 Stable. Choose a channel in **Settings → System**. Clients older than 1.1.12 do not discover the new `key-v` releases; use the release page above for the one-time manual update. The older `manual-v` releases remain available.
 
 Stable publication requires testing and the owner's decision. Starting with 1.1.9, Settings shows the installed build's Dev or Stable identity next to its version. Selecting another update channel does not change that identity. Published installers and tags are immutable; a changed package gets a new version.
 
