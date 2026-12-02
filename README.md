@@ -33,7 +33,7 @@ Pro keeps working offline after activation. Starting with 1.1.10, paste the shor
 
 ## Install
 
-Download the [CosmoFlick 1.1.13 Dev installer](https://github.com/ivanmasiutin-ai/CosmoFlick-Releases/releases/tag/key-v1.1.13) for Windows 10 and 11.
+Download the [CosmoFlick 1.1.14 Dev installer](https://github.com/ivanmasiutin-ai/CosmoFlick-Releases/releases/tag/key-v1.1.14) for Windows 10 and 11.
 
 **The app and installer do not have Windows Authenticode signatures. Windows may show an unknown publisher or a SmartScreen warning. Clients older than 1.1.12 must install a compatible version manually once to enable updates verified by CosmoFlick's own pinned key.** Read the release notes and limitations before testing.
 
